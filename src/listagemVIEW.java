@@ -203,7 +203,8 @@ public class listagemVIEW extends javax.swing.JFrame {
                 });
             }
         } catch (Exception e) {
+            javax.swing.JOptionPane.showMessageDialog(this, "Erro ao carregar listagem: " + e.getMessage());
         }
-    
+         
     }
 }
